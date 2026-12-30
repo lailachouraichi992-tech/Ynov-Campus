@@ -8,7 +8,7 @@ export default function Campus() {
 
 
     {/* container-1  */}
-    <img className="container-8" src="/public/images/Ynov Capture.png" 
+    <img className="container-8" src="public\images\images.png" 
   alt="Campus Ynov" />
  <div className="container-1">
  

@@ -74,14 +74,6 @@
 }
 
 
-.img-3{
-
-    width: 100%;
-  height: auto;
-  
-
-}
-
 
 #titre-1{ 
     
@@ -226,12 +218,11 @@ h6{
 
 .img-3{
 
-    width: 400px;
-    height: 600px;
+    width: 200px;
+    height: 500px;
     border:black 5PX solid;
     margin-inline: 50PX;
-    padding: 30PX;
-    margin-right: 49PX;
+    margin-left: 10PX;
     float: left;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -245,17 +236,17 @@ h6{
 
     gap:  90PX;
     padding: 10PX;
-    float: right;
     margin-right: 10PX;
+    text-align: center;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 10px;
     justify-content: space-evenly;
     display: inline-grid;
-      display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+   flex-direction: column;
 
 
 }
@@ -432,6 +423,7 @@ h6{
     padding: 10PX;
         margin-bottom: 50px;
           display: inline-flex;
+          
 
 
 
@@ -453,6 +445,8 @@ h6{
     margin-top: 350px;
     margin-bottom: 50px;
     margin-left: min(200px,10%);
+     flex-direction: column;
+
 }
 
 
@@ -462,6 +456,8 @@ h6{
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10px;
+   flex-direction: column;
+
 
 
 
@@ -475,6 +471,8 @@ h6{
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10px;
+   flex-direction: column;
+
 
 }
 
@@ -496,6 +494,8 @@ h6{
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10px;
+
+   flex-direction: column;
 
 
 
@@ -522,7 +522,7 @@ h6{
   grid-template-columns: 1fr 1fr;
   gap: 10px;
   float: left;
-      flex-direction: column;
+    flex-direction: column;
 
 
 

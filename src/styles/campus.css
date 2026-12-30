@@ -233,16 +233,30 @@ h6{
     padding: 30PX;
     margin-right: 49PX;
     float: left;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+
 
 
 }
 
 #container-12{
-    flex-direction: column;
+
     gap:  90PX;
     padding: 10PX;
-    float: left;
-     margin-left: 49PX;
+    float: right;
+    margin-right: 10PX;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    justify-content: space-evenly;
+    display: inline-grid;
+      display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+
+
 
 }
 
@@ -377,10 +391,11 @@ h6{
 
    width: 400px;
     height: 600px;
-    border:black 2PX solid;
+   border: rgb(136, 136, 222) solid 3px;
     margin-inline: 50PX;
     margin-left: 19PX;
     float: left;
+    margin-bottom: 50px;
     
 
 
@@ -396,7 +411,9 @@ h6{
     margin-inline: 50PX;
     padding: 30PX;
     margin-right: 10PX;
-    float: right;
+    float: left;
+    margin-bottom: 50px;
+
 
 
 }
@@ -408,11 +425,15 @@ h6{
 
     width: 400px;
     height: 600px;
-    border:black 5PX solid;
     margin-inline: 50PX;
-    padding: 30PX;
+   border: blue solid 3px;
     margin-left: 10PX;
     float: left;
+    padding: 10PX;
+        margin-bottom: 50px;
+          display: inline-flex;
+
+
 
 }
 
@@ -435,15 +456,46 @@ h6{
 }
 
 
-.container-15{
+.container-5{
 
-    flex-direction: column;
-    gap:  90PX;
-    padding: 10PX;
-    float: left;
-    margin-left: 49PX;
-    margin-top: 50px;
-    margin-bottom: 50px;
+  
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+
+
+
+
+}
+
+
+.container-6{
+
+  
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+
+}
+
+.container-5{
+
+  
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+
+
+
+
+}
+
+.container-6{
+
+  
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
 
 
 
@@ -466,14 +518,13 @@ h6{
 
 
 #container-17{
-    flex-direction: column;
-    gap:20PX;
-    padding: 10PX;
-    float: right;
-    margin-right: 150px;
- 
-     margin-top: 50PX;
-        margin-bottom: 50PX;
+     display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  float: left;
+      flex-direction: column;
+
+
 
 
 }
